@@ -10,6 +10,14 @@ default = [
   { url = "https://cdn.daoyuan.mayuworld.com/characters/images/v1/%E6%9D%8E%E9%93%AD.image.c28b4815d7.webp" },
   { url = "https://cdn.daoyuan.mayuworld.com/characters/images/v1/%E6%9D%8E%E9%93%AD.image.fdf795f5fd.webp" },
   { url = "https://cdn.daoyuan.mayuworld.com/characters/images/v1/%E6%9D%8E%E9%93%AD.image.d8a6332b94.webp" },
+  { url = "https://raw.githubusercontent.com/YttriumCarbide/Daoyuan/v2/assets/characters/li-ming/01-lotus-umbrella-4c4902912292.png" },
+  { url = "https://raw.githubusercontent.com/YttriumCarbide/Daoyuan/v2/assets/characters/li-ming/02-red-pillar-sword-3f1ebd771460.webp" },
+  { url = "https://raw.githubusercontent.com/YttriumCarbide/Daoyuan/v2/assets/characters/li-ming/03-black-rose-e39fc9b2ed4b.webp" },
+  { url = "https://raw.githubusercontent.com/YttriumCarbide/Daoyuan/v2/assets/characters/li-ming/04-modern-portrait-3e70d549c8f2.webp" },
+  { url = "https://raw.githubusercontent.com/YttriumCarbide/Daoyuan/v2/assets/characters/li-ming/05-blue-lotus-291084b6cdc4.webp" },
+  { url = "https://raw.githubusercontent.com/YttriumCarbide/Daoyuan/v2/assets/characters/li-ming/06-golden-butterflies-a70b7d034d56.webp" },
+  { url = "https://raw.githubusercontent.com/YttriumCarbide/Daoyuan/v2/assets/characters/li-ming/07-silver-dragon-976f00e2c3e0.webp" },
+  { url = "https://raw.githubusercontent.com/YttriumCarbide/Daoyuan/v2/assets/characters/li-ming/08-gilded-forest-a1b0f38b233e.webp" },
 ]
 special = [
   { url = "https://cdn.daoyuan.mayuworld.com/characters/images/v1/%E6%9D%8E%E9%93%AD.image.ad669e0a8f.webp" },
