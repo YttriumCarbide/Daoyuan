@@ -1,0 +1,34 @@
+#:schema ../../schema/theme.schema.json
+# 哥特立绘
+
+description = "哥特立绘"
+comment = "哥特"
+tags = []
+
+[[characters."白疏影".images]]
+url = "https://i.daoyuan.mayuworld.com/img/1796223702348_ChatGPT_图像_2026年11月8日_00_17_02.png"
+tags = []
+
+[[characters."檀虹羽".images]]
+url = "https://i.daoyuan.mayuworld.com/img/1796224376547_ChatGPT_图像_2026年12月2日_23_12_04.png"
+tags = []
+
+[[characters."李牧".images]]
+url = "https://i.daoyuan.mayuworld.com/img/1796224376645_ChatGPT_图像_2026年12月2日_23_12_11.png"
+tags = []
+
+[[characters."蜃娆".images]]
+url = "https://i.daoyuan.mayuworld.com/img/1796224838393_file_000000000d248211a4a34c4fecfbd7b8.png"
+tags = []
+
+[[characters."秦心".images]]
+url = "https://i.daoyuan.mayuworld.com/img/1796224837402_file_00000000bdcc81f5a89f0e0762f16cdb.png"
+tags = []
+
+[[characters."玄璃".images]]
+url = "https://i.daoyuan.mayuworld.com/img/1796224835437_file_000000001fd482309d30bfd50eaac677.png"
+tags = []
+
+[[characters."叶焚渊".images]]
+url = "https://i.daoyuan.mayuworld.com/img/1796224827089_file_00000000843082118f7a676f40c8f6b1.png"
+tags = []

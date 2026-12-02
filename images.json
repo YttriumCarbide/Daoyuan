@@ -595,6 +595,12 @@
             "theme": "child",
             "tags": [],
             "comment": "幼年"
+          },
+          {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796224831357_file_0000000061d481f58d9cca2cdb06144f.png",
+            "theme": "steampunk",
+            "tags": [],
+            "comment": "蒸汽"
           }
         ]
       },
@@ -849,6 +855,12 @@
             "theme": "magic",
             "tags": [],
             "comment": "魔法学院"
+          },
+          {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796224827089_file_00000000843082118f7a676f40c8f6b1.png",
+            "theme": "gothic",
+            "tags": [],
+            "comment": "哥特"
           }
         ]
       },
@@ -932,6 +944,12 @@
             "theme": "nai",
             "tags": [],
             "comment": "Nai"
+          },
+          {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796225409271_蒸汽空艇上的商心慈.png",
+            "theme": "steampunk",
+            "tags": [],
+            "comment": "蒸汽"
           }
         ]
       },
@@ -2105,6 +2123,12 @@
             "theme": "magic",
             "tags": [],
             "comment": "魔法学院"
+          },
+          {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796224826784_file_000000005e7481fa9a46e05fb8a71647.png",
+            "theme": "steampunk",
+            "tags": [],
+            "comment": "蒸汽"
           }
         ]
       },
@@ -2162,6 +2186,12 @@
             "theme": "nai",
             "tags": [],
             "comment": "Nai"
+          },
+          {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796224376645_ChatGPT_图像_2026年12月2日_23_12_11.png",
+            "theme": "gothic",
+            "tags": [],
+            "comment": "哥特"
           }
         ]
       },
@@ -2743,6 +2773,12 @@
             "theme": "child",
             "tags": [],
             "comment": "幼年"
+          },
+          {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796225453358_file_00000000951c820cae5f4b24e04dd5f8.png",
+            "theme": "ukiyo-e",
+            "tags": [],
+            "comment": "浮世绘"
           }
         ]
       },
@@ -2783,6 +2819,12 @@
             "theme": "magic",
             "tags": [],
             "comment": "魔法学院"
+          },
+          {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796224376547_ChatGPT_图像_2026年12月2日_23_12_04.png",
+            "theme": "gothic",
+            "tags": [],
+            "comment": "哥特"
           }
         ]
       },
@@ -2952,6 +2994,11 @@
         "type": "character",
         "images": [
           {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796224224940_Image_1796223956644_924.png",
+            "theme": "default",
+            "tags": []
+          },
+          {
             "url": "https://free-img.400040.xyz/4/2026/04/25/69ebbc209c0f5.jpg",
             "theme": "default",
             "tags": []
@@ -2972,6 +3019,11 @@
       "温月清": {
         "type": "character",
         "images": [
+          {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796224219753_Image_1796223955603_403.png",
+            "theme": "default",
+            "tags": []
+          },
           {
             "url": "https://free-img.400040.xyz/4/2026/05/13/6a041d1bda8a7.png",
             "theme": "default",
@@ -3205,6 +3257,12 @@
             "theme": "nai",
             "tags": [],
             "comment": "Nai"
+          },
+          {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796224835437_file_000000001fd482309d30bfd50eaac677.png",
+            "theme": "gothic",
+            "tags": [],
+            "comment": "哥特"
           }
         ]
       },
@@ -3433,6 +3491,11 @@
         "type": "character",
         "images": [
           {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796224130813_734AFF76AA42B518A56A5F540AA539F3.png",
+            "theme": "default",
+            "tags": []
+          },
+          {
             "url": "https://free-img.400040.xyz/4/2026/05/13/6a041c8a97bd4.png",
             "theme": "default",
             "tags": []
@@ -3509,6 +3572,12 @@
             "theme": "nai",
             "tags": [],
             "comment": "Nai"
+          },
+          {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796223702348_ChatGPT_图像_2026年11月8日_00_17_02.png",
+            "theme": "gothic",
+            "tags": [],
+            "comment": "哥特"
           }
         ]
       },
@@ -3642,12 +3711,23 @@
             "theme": "child",
             "tags": [],
             "comment": "幼年"
+          },
+          {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796224829333_file_00000000a214823083f137070d1d28ab.png",
+            "theme": "steampunk",
+            "tags": [],
+            "comment": "蒸汽"
           }
         ]
       },
       "石昊": {
         "type": "character",
         "images": [
+          {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796224135699_shihao.png",
+            "theme": "default",
+            "tags": []
+          },
           {
             "url": "https://free-img.400040.xyz/4/2026/05/13/6a041947ae6db.png",
             "theme": "default",
@@ -3724,6 +3804,12 @@
               "VOTE"
             ],
             "comment": "JK"
+          },
+          {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796224837402_file_00000000bdcc81f5a89f0e0762f16cdb.png",
+            "theme": "gothic",
+            "tags": [],
+            "comment": "哥特"
           }
         ]
       },
@@ -4001,6 +4087,12 @@
               "VOTE"
             ],
             "comment": "魔法少女"
+          },
+          {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796225450588_file_00000000a6a88209b6748682d05b23be.png",
+            "theme": "ukiyo-e",
+            "tags": [],
+            "comment": "浮世绘"
           }
         ]
       },
@@ -4644,6 +4736,12 @@
             "theme": "nai",
             "tags": [],
             "comment": "Nai"
+          },
+          {
+            "url": "https://i.daoyuan.mayuworld.com/img/1796224838393_file_000000000d248211a4a34c4fecfbd7b8.png",
+            "theme": "gothic",
+            "tags": [],
+            "comment": "哥特"
           }
         ]
       },

@@ -1,0 +1,14 @@
+#:schema ../../schema/theme.schema.json
+# 浮世绘立绘
+
+description = "浮世绘立绘"
+comment = "浮世绘"
+tags = []
+
+[[characters."绯月".images]]
+url = "https://i.daoyuan.mayuworld.com/img/1796225450588_file_00000000a6a88209b6748682d05b23be.png"
+tags = []
+
+[[characters."樊月汐".images]]
+url = "https://i.daoyuan.mayuworld.com/img/1796225453358_file_00000000951c820cae5f4b24e04dd5f8.png"
+tags = []

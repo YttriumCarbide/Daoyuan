@@ -33,8 +33,11 @@ const LEGACY_SECTIONS: Record<string, string> = {
   child: "childPortraits",
   magic: "magicPortraits",
   "magical-girl": "magicalGirlPortraits",
+  gothic: "gothicPortraits",
+  steampunk: "steampunkPortraits",
+  "ukiyo-e": "ukiyoEPortraits",
 };
-const LEGACY_THEME_ORDER = ["wedding", "tarot", "swimsuit", "nai", "real", "qipao", "jk", "child", "magic", "magical-girl"];
+const LEGACY_THEME_ORDER = ["wedding", "tarot", "swimsuit", "nai", "real", "qipao", "jk", "child", "magic", "magical-girl", "gothic", "steampunk", "ukiyo-e"];
 const LEGACY_SECT_GROUPS: Record<string, string[]> = {
   玄天界: [
     "大周仙朝",
@@ -224,7 +227,10 @@ export function buildLegacyPortraits(
         pool === "jk" ||
         pool === "child" ||
         pool === "magic" ||
-        pool === "magical-girl"
+        pool === "magical-girl" ||
+        pool === "gothic" ||
+        pool === "steampunk" ||
+        pool === "ukiyo-e"
       ) {
         const current = portraits.charPortraits![name];
         portraits.charPortraits![name] = current ? `${current}|${urls}` : urls;

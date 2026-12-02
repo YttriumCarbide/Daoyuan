@@ -78,6 +78,24 @@
       "icon": "🌙",
       "order": 130,
       "sourceKey": "magicalGirlPortraits"
+    },
+    "gothic": {
+      "name": "哥特",
+      "icon": "🦇",
+      "order": 140,
+      "sourceKey": "gothicPortraits"
+    },
+    "steampunk": {
+      "name": "蒸汽",
+      "icon": "⚙️",
+      "order": 150,
+      "sourceKey": "steampunkPortraits"
+    },
+    "ukiyo-e": {
+      "name": "浮世绘",
+      "icon": "🌊",
+      "order": 160,
+      "sourceKey": "ukiyoEPortraits"
     }
   },
   "aliases": {}

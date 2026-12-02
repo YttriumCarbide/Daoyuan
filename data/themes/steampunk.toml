@@ -1,0 +1,22 @@
+#:schema ../../schema/theme.schema.json
+# 蒸汽立绘
+
+description = "蒸汽立绘"
+comment = "蒸汽"
+tags = []
+
+[[characters."南可熙".images]]
+url = "https://i.daoyuan.mayuworld.com/img/1796224831357_file_0000000061d481f58d9cca2cdb06144f.png"
+tags = []
+
+[[characters."李未晞".images]]
+url = "https://i.daoyuan.mayuworld.com/img/1796224826784_file_000000005e7481fa9a46e05fb8a71647.png"
+tags = []
+
+[[characters."百铃".images]]
+url = "https://i.daoyuan.mayuworld.com/img/1796224829333_file_00000000a214823083f137070d1d28ab.png"
+tags = []
+
+[[characters."商心慈".images]]
+url = "https://i.daoyuan.mayuworld.com/img/1796225409271_蒸汽空艇上的商心慈.png"
+tags = []
